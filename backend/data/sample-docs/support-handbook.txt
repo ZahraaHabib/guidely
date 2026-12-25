@@ -1,0 +1,3 @@
+SUPPORT HANDBOOK
+
+All customer-impacting incidents must receive an acknowledgement within one business hour. Set the incident severity based on customer impact, document updates in the incident channel, and create a post-incident review for severity-one events within five business days.
